@@ -20,7 +20,7 @@ The notebook uses `creditCard.csv`, which contains anonymized credit card transa
 1. Clone this repository:
    ```bash
    git clone https://github.com/ShahKrishi/Outliers.git
-````
+   ```
 
 2. Open the Jupyter notebook:
 
